@@ -44,4 +44,5 @@ This Privacy Policy may be updated from time to time for any reason. The Service
 
 If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at:
 
-***dreamycloud.dev@gmail.com*
+
+**dreamycloud.dev@gmail.com**
